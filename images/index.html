@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Team Mobility UK | Bus Franchising & Transport Strategy Consultancy</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	<meta name="description" content="Specialist transport consultancy supporting bus franchising, transport strategy development and zero-emission transition programmes across Great Britain." />
+
+	<meta name="robots" content="index, follow" />
+	<meta name="author" content="Team Mobility UK" />
+	<!-- Favicon -->
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+	<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+	<link rel="icon" type="image/png" sizes="192x192" href="/web-app-manifest-192x192.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<!-- Open Graph (important for LinkedIn & sharing) -->
+	<meta property="og:title" content="Team Mobility UK | Bus Franchising & Transport Strategy Consultancy">
+	<meta property="og:description" content="Specialist consultancy in bus franchising, transport strategies and zero-emission transition programmes across Great Britain.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://www.team-mobility-uk.com/">
+	<meta property="og:image" content="https://www.team-mobility-uk.com/og-image.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="627">
+	<!-- Twitter -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Team Mobility UK">
+	<meta name="twitter:description" content="Bus franchising and zero-emission transport strategy specialists in Great Britain.">
+	<meta name="twitter:image" content="https://www.team-mobility-uk.com/og-image.jpg">
+	<!-- Structured Data for Google -->
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@type": "Organization",
+	  "name": "Team Mobility UK",
+	  "url": "https://www.team-mobility-uk.com/",
+	  "logo": "https://www.team-mobility-uk.com/images/LOGO_Source_TeamMobility.png",
+	  "email": "contact@team-mobility.uk",
+	  "areaServed": {
+	    "@type": "Country",
+	    "name": "United Kingdom"
+	  },
+	  "sameAs": ["https://www.linkedin.com/company/team-mobility-uk/"]
+	}
+	</script>
+
+	<!-- Polices de la maquette -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Varela+Round&display=swap" rel="stylesheet">
+
+	<style>
+		/* Couleurs de la maquette : modifiez-les ici pour toute la page */
+		:root {
+			--accent: #A1B929;      /* vert : boutons et bandeau contact */
+			--blue: #5274B9;        /* bleu : section outils, pied de page, bouton e-mail */
+			--blue-card: #4A69AA;   /* cartes de la section outils */
+			--blue-hover: #43619F;
+			--navy: #24356F;        /* bleu nuit : texte sur fond vert */
+			--ink: #2B3440;         /* texte principal */
+			--muted: #555555;
+			--body: #444444;
+			--light: #F1F6F5;       /* fonds clairs */
+			--line: #DCE7E6;        /* bordures */
+			--link: #2F7F86;
+			--link-hover: #1F5F65;
+		}
+
+		* { box-sizing: border-box; }
+		html { scroll-behavior: smooth; }
+		body { margin: 0; font-family: 'Source Sans 3', Helvetica, sans-serif; color: var(--ink); background: #FFFFFF; }
+		h1, h2, h3 { font-family: 'Source Sans 3', Helvetica, sans-serif; font-weight: 700; }
+		a { color: var(--link); }
+		a:hover { color: var(--link-hover); }
+		img { display: block; }
+
+		.wrap { max-width: 1264px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
+		.section { padding-top: 88px; padding-bottom: 88px; }
+		.h2 { margin: 0 0 12px; font-size: 36px; line-height: 1.15; }
+		.intro { margin: 0 0 40px; font-size: 17px; color: var(--muted); max-width: 720px; }
+
+		/* En-tête */
+		.header { position: relative; background: linear-gradient(135deg, #3A55B0 0%, #3D7F98 55%, #4C9A8F 80%, #7FAF55 100%); color: #FFFFFF; }
+		.nav { padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+		.brand { display: flex; align-items: center; gap: 12px; color: #FFFFFF; text-decoration: none; }
+		.brand:hover { color: #FFFFFF; }
+		.logo { display: flex; flex-direction: column; line-height: 0.9; font-family: 'Varela Round', 'Source Sans 3', sans-serif; color: #FFFFFF; }
+		.logo span { font-size: 26px; }
+		.logo .bars { display: flex; align-items: center; gap: 3px; }
+		.logo .bar { width: 4px; height: 20px; background: #FFFFFF; border-radius: 2px; }
+		.logo .bar:nth-child(3) { margin-right: 4px; }
+		.uk { font-size: 14px; font-weight: 600; letter-spacing: 0.12em; padding: 4px 8px; border: 1px solid rgba(255,255,255,0.6); border-radius: 4px; }
+		.menu { display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; }
+		.menu a { color: #FFFFFF; text-decoration: none; }
+		.menu a:hover { color: #FFFFFF; opacity: 0.8; }
+		.btn-accent { background: var(--accent); color: var(--navy); text-decoration: none; font-weight: 600; border-radius: 8px; }
+		.btn-accent:hover { color: var(--navy); filter: brightness(1.05); }
+		.nav .btn-accent { padding: 12px 20px; min-height: 44px; display: inline-flex; align-items: center; }
+
+		.hero { padding-top: 72px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
+		.hero-text { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+		.eyebrow { margin: 0; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #FFFFFF; opacity: 0.9; font-weight: 600; }
+		.hero h1 { margin: 0; font-size: 56px; line-height: 1.05; }
+		.lead { margin: 0; font-size: 19px; line-height: 1.6; color: #F1F5FA; max-width: 620px; }
+		.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+		.hero-actions a { padding: 14px 24px; border-radius: 8px; font-size: 16px; }
+		.btn-ghost { border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 500; }
+		.btn-ghost:hover { color: #FFFFFF; background: rgba(255,255,255,0.1); }
+		.hero-img { flex: 1 1 380px; min-width: 0; height: 380px; border-radius: 16px; overflow: hidden; }
+		.hero-img img { width: 100%; height: 100%; object-fit: cover; }
+
+		/* Chiffres clés */
+		.facts { background: var(--light); border-bottom: 1px solid var(--line); }
+		.facts .wrap { padding-top: 40px; padding-bottom: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; }
+		.fact-num { font-size: 36px; font-weight: 700; }
+		.fact-txt { font-size: 15px; color: var(--muted); margin-top: 4px; }
+
+		/* Qui sommes-nous */
+		.about { padding-top: 88px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 48px; }
+		.about > div { flex: 1 1 360px; min-width: 0; }
+		.about .h2 { margin-bottom: 16px; }
+		.about p { margin: 0; font-size: 17px; line-height: 1.65; color: var(--body); }
+		.about-box { background: var(--light); border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+		.about-box h3 { margin: 0; font-size: 20px; }
+		.about .about-box p { font-size: 16px; line-height: 1.6; }
+
+		/* Offre */
+		.offer { padding-top: 56px; padding-bottom: 88px; }
+		.services { display: flex; gap: 20px; align-items: stretch; }
+		.svc-panel { border-radius: 16px; padding: 20px; display: flex; flex-direction: column; }
+		.svc-advisory { background: #F2F6E6; flex: 4 1 0; min-width: 0; }
+		.svc-assurance { background: #E9EEF8; flex: 1 1 0; min-width: 240px; }
+		.svc-label { margin: 0 0 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--link); }
+		.svc-assurance .svc-label { color: var(--blue); }
+		.svc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; flex: 1; }
+		.svc { background: #FFFFFF; border-radius: 12px; border-top: 4px solid var(--accent); padding: 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+		.svc-assurance .svc { border-top-color: var(--blue); }
+		.svc-alt { border-top: 4px dashed var(--link); position: relative; }
+		.svc-alt::before { content: ""; position: absolute; left: -9px; top: 8px; bottom: 8px; border-left: 2px dashed var(--line); }
+		.svc h3 { margin: 0; font-size: 22px; color: var(--blue); display: flex; align-items: center; gap: 10px; }
+		.svc-num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: var(--link); color: #FFFFFF; font-size: 14px; flex: none; }
+		.svc-sub { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--link); }
+		.svc p:not(.svc-sub) { margin: 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+		.svc strong { color: var(--ink); }
+		@media (max-width: 1180px) {
+			.services { flex-direction: column; }
+			.svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+			.svc-alt::before { display: none; }
+		}
+
+		/* Équipe */
+		.team { background: var(--light); }
+		.group { margin: 0 0 16px; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+		.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 40px; }
+		.people:last-child { margin-bottom: 0; }
+		.person { display: flex; gap: 14px; align-items: center; background: #FFFFFF; border-radius: 12px; padding: 16px; text-decoration: none; color: var(--ink); }
+		.person:hover { color: var(--ink); box-shadow: 0 2px 10px rgba(36,53,111,0.12); }
+		.ini { width: 56px; height: 56px; flex: none; border-radius: 50%; background: var(--line); color: var(--navy); display: flex; align-items: center; justify-content: center; font-weight: 600; }
+		.ini.lead-ini { background: var(--blue); color: #FFFFFF; }
+		.ini.photo { object-fit: cover; object-position: center top; background: var(--line); }
+		.p-name { font-weight: 600; }
+		.p-info { font-size: 13px; color: var(--muted); }
+
+		/* Visites d'étude */
+		.visits-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+		@media (max-width: 1180px) { .visits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+		.visit { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+		.visit img { width: 100%; height: 170px; object-fit: cover; background: #E7EDF4; }
+		.visit-body { padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+		.visit h3 { margin: 0; font-size: 22px; }
+		.visit-body { flex: 1; }
+		.visit-tag { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--link); background: var(--light); border-radius: 999px; padding: 4px 10px; }
+		.visit-desc { margin: 0; font-size: 15px; line-height: 1.55; color: var(--muted); }
+		.visit-meta { margin: 0; font-size: 13px; color: var(--muted); padding-top: 10px; border-top: 1px solid var(--line); margin-top: 6px; }
+		.visit-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: auto; padding-top: 12px; }
+		.visit-actions a { font-weight: 600; }
+		.visit-btn { background: var(--accent); color: var(--navy); text-decoration: none; padding: 10px 16px; border-radius: 8px; font-size: 15px; }
+		.visit-btn:hover { color: var(--navy); filter: brightness(1.05); }
+
+		/* Outils */
+		.tools { background: var(--blue); color: #FFFFFF; }
+		.tools .h2 { margin-bottom: 40px; }
+		.tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+		.tool { background: var(--blue-card); border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+		.tool h3 { margin: 0; font-size: 24px; }
+		.tool p { margin: 0; font-size: 16px; line-height: 1.6; color: #FFFFFF; }
+		.tool a { color: #FFFFFF; font-weight: 600; }
+		.tool a:hover { color: #FFFFFF; opacity: 0.85; }
+
+		/* Références */
+		.references .intro { margin-bottom: 32px; }
+		.featured { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; margin-bottom: 48px; }
+		.case { border: 1px solid var(--line); border-radius: 14px; padding: 28px; display: flex; flex-direction: column; }
+		.case-head { display: flex; align-items: center; gap: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+		.case-head img { height: 52px; width: auto; max-width: 130px; object-fit: contain; flex: none; }
+		.case-head h3 { margin: 0; font-size: 24px; }
+		.case-meta { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
+		.case dl { margin: 0 0 16px; }
+		.case dt { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); margin-top: 14px; }
+		.case dt:first-child { margin-top: 0; }
+		.case dd { margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: var(--body); }
+		.case-link { margin-top: auto; font-weight: 600; }
+		.ref-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-bottom: 40px; }
+		.ref { border: 1px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; }
+		.ref-logo { height: 52px; display: flex; align-items: center; margin-bottom: 16px; }
+		.ref-logo img { max-height: 52px; max-width: 150px; width: auto; height: auto; object-fit: contain; }
+		.ref-meta { margin: 0; font-size: 13px; color: var(--muted); }
+		.ref h4 { margin: 4px 0 2px; font-size: 19px; }
+		.ref-size { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+		.ref-mission { margin: 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+		.ref-visit { margin-top: 12px; font-size: 14px; font-weight: 600; }
+		.logos { border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin-bottom: 32px; }
+		.logos img { width: 100%; height: auto; }
+		.ref-links { display: flex; flex-wrap: wrap; gap: 16px; }
+		.ref-links a { border: 1px solid var(--line); border-radius: 10px; padding: 14px 20px; text-decoration: none; font-weight: 600; }
+		.ref-links a:hover { background: var(--light); }
+
+		/* Contact */
+		.contact { background: var(--accent); }
+		.contact .wrap { padding-top: 72px; padding-bottom: 72px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; }
+		.contact .wrap > div { flex: 1 1 480px; min-width: 0; }
+		.contact .h2 { color: var(--navy); }
+		.contact p { margin: 0; font-size: 17px; color: var(--ink); }
+		.btn-navy { background: var(--blue); color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 16px 28px; border-radius: 8px; font-size: 17px; }
+		.btn-navy:hover { color: #FFFFFF; background: var(--blue-hover); }
+		.contact .wrap > .contact-card { flex: 0 0 auto; }
+		.contact-card { display: flex; align-items: center; gap: 20px; background: #FFFFFF; border-radius: 14px; padding: 20px 24px; }
+		.contact-card img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; object-position: center top; flex: none; }
+		.contact .cc-label { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+		.contact .cc-name { margin: 2px 0 12px; font-size: 22px; font-weight: 700; color: var(--navy); }
+		.contact-card .btn-navy { display: inline-block; font-size: 16px; padding: 12px 20px; }
+
+		/* Pied de page */
+		.footer { background: var(--blue); color: #FFFFFF; }
+		.footer .wrap { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; }
+		.footer-links { display: flex; gap: 20px; }
+		.footer a { color: #FFFFFF; }
+		.footer a:hover { color: #FFFFFF; opacity: 0.85; }
+
+		/* Barre de raccourcis */
+		[id] { scroll-margin-top: 72px; }
+		.quicknav { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(255,255,255,0.97); box-shadow: 0 2px 12px rgba(36,53,111,0.12); transform: translateY(-110%); transition: transform 0.25s ease; }
+		.quicknav.is-visible { transform: translateY(0); }
+		.quicknav-inner { display: flex; align-items: center; gap: 24px; height: 60px; }
+		.quicknav-brand { font-family: 'Varela Round', 'Source Sans 3', sans-serif; font-size: 18px; color: var(--navy); text-decoration: none; white-space: nowrap; }
+		.quicknav-brand span { font-family: 'Source Sans 3', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; border: 1px solid var(--navy); border-radius: 4px; padding: 1px 5px; margin-left: 4px; vertical-align: 2px; }
+		.quicknav-links { display: flex; gap: 22px; font-size: 15px; flex: 1; overflow-x: auto; scrollbar-width: none; }
+		.quicknav-links::-webkit-scrollbar { display: none; }
+		.quicknav-links a { color: var(--ink); text-decoration: none; white-space: nowrap; padding: 6px 0; border-bottom: 2px solid transparent; }
+		.quicknav-links a:hover { color: var(--link); }
+		.quicknav-links a.is-active { color: var(--link); border-bottom-color: var(--accent); font-weight: 600; }
+		.quicknav-cta { padding: 9px 16px; font-size: 15px; white-space: nowrap; }
+
+		/* News */
+		.news { background: var(--light); }
+		.news-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; margin-bottom: 40px; }
+		.news-head .intro { margin-bottom: 0; }
+		.news-follow { border: 1px solid var(--line); background: #FFFFFF; border-radius: 10px; padding: 12px 18px; text-decoration: none; font-weight: 600; white-space: nowrap; }
+		.news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+		.news-item { background: #FFFFFF; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+		.news-item.is-hidden { display: none; }
+		.news-meta { margin: 0; font-size: 13px; color: var(--muted); }
+		.news-tag { font-weight: 600; color: var(--link); }
+		.news-new { display: inline-block; margin-left: 6px; background: var(--accent); color: var(--navy); font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 999px; padding: 2px 8px; vertical-align: 1px; }
+		.news-item h3 { margin: 0; font-size: 18px; line-height: 1.3; }
+		.news-item p:not(.news-meta) { margin: 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+		.news-item a { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: 15px; }
+		.news-more { display: block; margin: 28px auto 0; background: #FFFFFF; border: 1px solid var(--line); border-radius: 10px; padding: 12px 22px; font: inherit; font-weight: 600; color: var(--link); cursor: pointer; }
+		.news-more:hover { background: var(--line); }
+
+		/* Téléphone */
+		@media (max-width: 600px) {
+			.wrap { padding-left: 20px; padding-right: 20px; }
+			.section, .about { padding-top: 56px; padding-bottom: 56px; }
+			.about { padding-bottom: 24px; }
+			.offer { padding-top: 40px; padding-bottom: 56px; }
+			.hero { padding-top: 40px; padding-bottom: 56px; gap: 36px; }
+			.hero h1 { font-size: 38px; }
+			.lead { font-size: 17px; }
+			.hero-img { height: 240px; }
+			.menu { gap: 10px 20px; }
+			.h2 { font-size: 28px; }
+			.fact-num { font-size: 30px; }
+			.about-box, .tool { padding: 24px; }
+			.tools-grid { grid-template-columns: 1fr; }
+			.visits-grid { grid-template-columns: 1fr; }
+			.svc-grid { grid-template-columns: 1fr; }
+			.svc-panel { padding: 14px; }
+			.contact .wrap { padding-top: 56px; padding-bottom: 56px; }
+			.contact .wrap > div { flex-basis: 100%; }
+			.btn-navy { font-size: 16px; padding: 14px 22px; }
+			.quicknav-inner { gap: 14px; height: 54px; }
+			.quicknav-brand, .quicknav-cta { display: none; }
+			.quicknav-links { gap: 18px; font-size: 14px; }
+			[id] { scroll-margin-top: 62px; }
+			.contact-card { width: 100%; padding: 18px; gap: 16px; }
+			.contact-card img { width: 72px; height: 72px; }
+			.contact-card .btn-navy { font-size: 15px; padding: 11px 16px; }
+		}
+	</style>
+</head>
+<body>
+
+	<!-- BARRE DE RACCOURCIS : apparaît en haut de l'écran dès qu'on fait défiler la page -->
+	<div class="quicknav" id="quicknav">
+		<div class="wrap quicknav-inner">
+			<a href="#" class="quicknav-brand">team mobility <span>UK</span></a>
+			<nav class="quicknav-links" aria-label="Sections">
+				<a href="#offer">Our services</a>
+				<a href="#team">Our team</a>
+				<a href="#visits">Study visits</a>
+				<a href="#tools">Tools</a>
+				<a href="#news">News</a>
+				<a href="#references">References</a>
+			</nav>
+			<a href="#contact" class="btn-accent quicknav-cta">Talk to us</a>
+		</div>
+	</div>
+
+	<!-- EN-TÊTE : menu + accroche -->
+	<header class="header">
+		<div class="wrap nav">
+			<a href="#" class="brand" aria-label="Team Mobility UK, back to top">
+				<div class="logo" aria-hidden="true">
+					<span class="bars"><span class="bar"></span><span class="bar"></span><span class="bar"></span>team</span>
+					<span>mobility</span>
+				</div>
+				<span class="uk" aria-hidden="true">UK</span>
+			</a>
+			<nav class="menu" aria-label="Main">
+				<a href="#offer">Our services</a>
+				<a href="#team">Our team</a>
+				<a href="#visits">Study visits</a>
+				<a href="#tools">Tools</a>
+				<a href="#news">News</a>
+				<a href="#references">References</a>
+			</nav>
+			<a href="#contact" class="btn-accent">Talk to us</a>
+		</div>
+
+		<div class="wrap hero">
+			<div class="hero-text">
+				<p class="eyebrow">Bus strategy · Franchising · Zero-emission fleets</p>
+				<h1>European bus franchising experience, built for UK transport authorities.</h1>
+				<p class="lead">A new era of rapid change for bus services in Great Britain has begun. We bring UK and continental experts together to help LTAs choose their operating model, design networks, let contracts and decarbonise fleets — with a confident, ambitious but practical approach.</p>
+				<div class="hero-actions">
+					<a href="#contact" class="btn-accent">Discuss your bus strategy</a>
+					<a href="#visits" class="btn-ghost">See our study visits</a>
+				</div>
+			</div>
+			<div class="hero-img">
+				<img src="images/Nott_web.jpg" alt="Green franchised bus in Great Britain" />
+			</div>
+		</div>
+	</header>
+
+	<!-- CHIFFRES CLÉS -->
+	<section class="facts" aria-label="Key facts">
+		<div class="wrap">
+			<div><div class="fact-num">25 years</div><div class="fact-txt">of European experience across bus operating models</div></div>
+			<div><div class="fact-num">Hundreds</div><div class="fact-txt">of franchising procedures managed in Europe</div></div>
+			<div><div class="fact-num">17 experts</div><div class="fact-txt">from the UK, France, Germany, Benelux and Switzerland</div></div>
+			<div><div class="fact-num">Public sector only</div><div class="fact-txt">both founding firms work only for public authorities</div></div>
+		</div>
+	</section>
+
+	<!-- QUI SOMMES-NOUS -->
+	<section class="wrap about">
+		<div>
+			<h2 class="h2">Founded by two public-sector consultancies</h2>
+			<p>Team Mobility UK was set up by <strong>Trans-Missions</strong> (France) and <strong>KCW</strong> (Germany). Both work exclusively for public authorities, large and small, urban and rural, and bring 25 years of experience with franchising and municipal ownership across Europe.</p>
+		</div>
+		<div class="about-box">
+			<h3>Active in the UK bus community</h3>
+			<p>Close links with the <a href="https://www.buscentreofexcellence.org.uk/" target="_blank">Bus Centre of Excellence</a> and active members of its Bus Franchising Group. Speakers at Quality Bus and Quality Rural Bus conferences on franchising practice, DRT in France and free public transport in continental Europe.</p>
+		</div>
+	</section>
+
+	<!-- NEWS
+	     Pour ajouter une actualité : copiez un bloc <article> ... </article> complet,
+	     collez-le EN PREMIER dans la liste, puis changez la date (data-date et datetime au format AAAA-MM-JJ),
+	     la date affichée, l'étiquette, le titre, le texte et le lien.
+	     Les 4 plus récentes s'affichent ; les autres apparaissent avec le bouton « Show all news ».
+	     Le badge « New » s'affiche tout seul pendant 30 jours. -->
+	<section id="news" class="news">
+		<div class="wrap section">
+			<div class="news-head">
+				<div>
+					<h2 class="h2">News</h2>
+					<p class="intro">Events, publications and new services from Team Mobility UK.</p>
+				</div>
+				<a href="https://www.linkedin.com/company/team-mobility-uk/" target="_blank" rel="noopener" class="news-follow">Follow us on LinkedIn</a>
+			</div>
+			<div class="news-grid" id="news-list">
+			<article class="news-item" data-date="2026-11-27">
+				<p class="news-meta"><time datetime="2026-11-27">27 November 2026</time> · <span class="news-tag">Study visit</span></p>
+				<h3>Study visits for 2027: see how Sélestat franchised a rural bus network</h3>
+				<p>Four rural districts in Alsace merged into one transport authority in 2024 and now run a single franchised bus network with new demand-responsive transport. One-day visits in English, dates on request.</p>
+				<a href="https://www.linkedin.com/feed/update/urn:li:activity:7532021509289062400/" target="_blank" rel="noopener">Read on LinkedIn →</a>
+			</article>
+			<article class="news-item" data-date="2026-11-20">
+				<p class="news-meta"><time datetime="2026-11-20">20 November 2026</time> · <span class="news-tag">Tool</span></p>
+				<h3>Greening your bus fleet: the TM Fleet Transition Model</h3>
+				<p>Compares every low and zero-emission option, including charging strategies, and sets out capital and operating costs to support your fleet strategy.</p>
+				<a href="#tools">See our tools →</a>
+			</article>
+			<article class="news-item" data-date="2026-11-12">
+				<p class="news-meta"><time datetime="2026-11-12">12 November 2026</time> · <span class="news-tag">Tool</span></p>
+				<h3>Reviewing your bus network: the TM Network Planning Model</h3>
+				<p>Brings together service levels and potential demand to map challenges and opportunities, and to compare network redesign options area by area.</p>
+				<a href="#tools">See our tools →</a>
+			</article>
+			<article class="news-item" data-date="2026-11-03">
+				<p class="news-meta"><time datetime="2026-11-03">3–5 November 2026</time> · <span class="news-tag">Event</span></p>
+				<h3>Team Mobility at Euro Bus Expo, Birmingham</h3>
+				<p>We were at the NEC for Euro Bus Expo, where bus devolution was a new theme this year, to share our UK and international experience.</p>
+				<a href="https://www.linkedin.com/feed/update/urn:li:activity:7521907434672713729/" target="_blank" rel="noopener">Read on LinkedIn →</a>
+			</article>
+			<article class="news-item" data-date="2026-10-28">
+				<p class="news-meta"><time datetime="2026-10-28">28 October 2026</time> · <span class="news-tag">Webinar</span></p>
+				<h3>Andy Gibbons on Leicester's 'One Network' Enhanced Partnership</h3>
+				<p>At a Bus Centre of Excellence webinar, Andy Gibbons presented One Network in Leicester, an example of an ambitious Enhanced Partnership. The recording is available.</p>
+				<a href="https://www.linkedin.com/feed/update/urn:li:activity:7521603235086815232/" target="_blank" rel="noopener">Watch the recording →</a>
+			</article>
+			<article class="news-item" data-date="2026-10-28">
+				<p class="news-meta"><time datetime="2026-10-28">October 2026</time> · <span class="news-tag">Event</span></p>
+				<h3>Meeting buyers at the Department for Transport's supplier events</h3>
+				<p>We took part in the DfT's SME and VCSE events in Bournemouth and Cambridge to meet public buyers and fellow suppliers.</p>
+				<a href="https://www.linkedin.com/feed/update/urn:li:activity:7521261748012818433/" target="_blank" rel="noopener">Read on LinkedIn →</a>
+			</article>
+			<article class="news-item" data-date="2026-10-20">
+				<p class="news-meta"><time datetime="2026-10-20">October 2026</time> · <span class="news-tag">Publication</span></p>
+				<h3>The French and German franchising models in Passenger Transport</h3>
+				<p>Our articles for Passenger Transport magazine explain how bus franchising works in France and Germany, and what UK authorities can learn from them.</p>
+				<a href="https://www.linkedin.com/feed/update/urn:li:activity:7518327795090071552/" target="_blank" rel="noopener">Read on LinkedIn →</a>
+			</article>
+			<article class="news-item" data-date="2026-09-10">
+				<p class="news-meta"><time datetime="2026-09-10">10 September 2026</time> · <span class="news-tag">Event</span></p>
+				<h3>Sponsor of the UK Bus Summit, Liverpool</h3>
+				<p>Team Mobility sponsored the UK Bus Summit, which brought together around 300 people working to transform bus services for communities.</p>
+				<a href="https://www.linkedin.com/feed/update/urn:li:activity:7504116287791423490/" target="_blank" rel="noopener">Read on LinkedIn →</a>
+			</article>
+			</div>
+			<button type="button" class="news-more" id="news-more" hidden>Show all news</button>
+		</div>
+	</section>
+
+	<!-- NOS SERVICES -->
+	<section id="offer" class="wrap offer">
+		<h2 class="h2">Our services</h2>
+		<p class="intro">Five ways we help, supporting each step of your bus reform journey.</p>
+		<div class="services">
+			<div class="svc-panel svc-advisory">
+				<p class="svc-label">Advisory</p>
+				<div class="svc-grid">
+					<article class="svc">
+						<h3><span class="svc-num">1</span>Explore</h3>
+						<p class="svc-sub">Study visits</p>
+						<p>See franchising and zero-emission buses in practice in Sélestat, Narbonne, Lyon (France) and Karlsruhe (Germany), with the authorities that run them.</p>
+					</article>
+					<article class="svc">
+						<h3><span class="svc-num">2</span>Diagnose</h3>
+						<p class="svc-sub">Network and fleet models</p>
+						<p><strong>TM NetworkFit</strong> maps service levels against potential demand.<br /><strong>TM FleetFit</strong> compares bus energies and their costs.</p>
+					</article>
+					<article class="svc">
+						<h3><span class="svc-num">3</span>Deliver</h3>
+						<p class="svc-sub">Franchising implementation</p>
+						<p>Contract design, procurement and the transition to the new operating model, through to the first day of service.</p>
+					</article>
+					<article class="svc svc-alt">
+						<h3>Partner</h3>
+						<p class="svc-sub">Enhanced Partnerships</p>
+						<p>An alternative to franchising: set up and strengthen an Enhanced Partnership with local operators, with clear commitments on both sides.</p>
+					</article>
+				</div>
+			</div>
+			<div class="svc-panel svc-assurance">
+				<p class="svc-label">Independent assurance</p>
+				<article class="svc">
+					<h3>Assure</h3>
+					<p class="svc-sub">Approved person report</p>
+					<p>An independent report on your franchising assessment, as required under section 123D of the Transport Act 2000.</p>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<!-- ÉQUIPE -->
+	<section id="team" class="team">
+		<div class="wrap section">
+			<h2 class="h2">Our UK and international bus experts</h2>
+			<p class="intro">All team members work in professional English.</p>
+
+			<h3 class="group">Leadership</h3>
+			<div class="people">
+				<a class="person" href="https://www.linkedin.com/in/arnaud-leger-7972a83a/" target="_blank"><img class="ini photo lead-ini" src="images/ALE_web.jpg" alt="" /><div><div class="p-name">Arnaud John Léger</div><div class="p-info">France/UK · Leadership, management, strategy</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/jonathan-bray-28807414/" target="_blank"><img class="ini photo lead-ini" src="images/JBR_web.jpg" alt="" /><div><div class="p-name">Jonathan Bray</div><div class="p-info">UK · Leadership, management, strategy</div></div></a>
+			</div>
+
+			<h3 class="group">UK independent experts</h3>
+			<div class="people">
+				<a class="person" href="https://www.linkedin.com/in/mike-weston-469b678a/" target="_blank"><img class="ini photo" src="images/MWE_web.jpg" alt="" /><div><div class="p-name">Mike Weston</div><div class="p-info">Franchising, operations, change management</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/john-barry-884837a2/" target="_blank"><img class="ini photo" src="images/JBA.jpg" alt="" /><div><div class="p-name">John Barry</div><div class="p-info">Planning, franchising, change management</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/nsrtvane/" target="_blank"><img class="ini photo" src="images/NVA.jpg" style="object-position: center 40%;" alt="" /><div><div class="p-name">Nick Vane</div><div class="p-info">Contract design, planning, operating models</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/andy-gibbons-654797167/" target="_blank"><img class="ini photo" src="images/AGI_web.jpg" alt="" /><div><div class="p-name">Andy Gibbons</div><div class="p-info">Contract design, planning, operating models</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/anne-marie-purcell-9ba684a/" target="_blank"><img class="ini photo" src="images/APU_web.jpg" alt="" /><div><div class="p-name">Anne Marie Purcell</div><div class="p-info">Change management, governance</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/clive-hartley-888a971/" target="_blank"><img class="ini photo" src="images/CHA_web.jpg" style="object-position: center 20%;" alt="" /><div><div class="p-name">Clive Hartley</div><div class="p-info">Hubs design, vehicle design</div></div></a>
+			</div>
+
+			<h3 class="group">International experts</h3>
+			<div class="people">
+				<a class="person" href="https://www.linkedin.com/in/didiervandevelde/" target="_blank"><img class="ini photo" src="images/DVV_web.jpg" alt="" /><div><div class="p-name">Didier Van de Velde</div><div class="p-info">NL/BE · Franchising, governance, strategy</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/juliendelabaca/" target="_blank"><img class="ini photo" src="images/JLA.jpg" alt="" /><div><div class="p-name">Julien De Labaca</div><div class="p-info">FR/ES · MaaS, marketing, intermodality</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/laurent-hien-23785757/" target="_blank"><img class="ini photo" src="images/LHI_web.jpg" alt="" /><div><div class="p-name">Laurent Hien</div><div class="p-info">FR · Contract design, planning, operating models</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/beat-mueller-4011687/" target="_blank"><img class="ini photo" src="images/BMU.jpeg" alt="" /><div><div class="p-name">Beat Mueller</div><div class="p-info">FR/CH · Strategy, franchising, economics</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/ivan-t-806085146/" target="_blank"><img class="ini photo" src="images/ITO_web.jpg" alt="" /><div><div class="p-name">Ivan Toquet</div><div class="p-info">FR · Franchising, planning, modelling</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/doerthebalzer/" target="_blank"><img class="ini photo" src="images/DBA.png" alt="" /><div><div class="p-name">Dörthe Balzer</div><div class="p-info">FR/DE · Planning, intermodality</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/steven-villette/" target="_blank"><img class="ini photo" src="images/SVI_web.jpg" alt="" /><div><div class="p-name">Steven Villette</div><div class="p-info">FR · Finance, cost modelling</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/anshel-cohen-72791b153/" target="_blank"><img class="ini photo" src="images/ACO.png" alt="" /><div><div class="p-name">Anshel Cohen</div><div class="p-info">DE/UK · Planning, decarbonisation</div></div></a>
+				<a class="person" href="https://www.linkedin.com/in/fabien-laurent-67151885/" target="_blank"><img class="ini photo" src="images/FLA_web.jpg" alt="" /><div><div class="p-name">Fabien Laurent</div><div class="p-info">DE/FR · Decarbonisation, cost modelling</div></div></a>
+			</div>
+		</div>
+	</section>
+
+	<!-- VISITES D'ÉTUDE -->
+	<section id="visits" class="wrap section">
+		<h2 class="h2">Study visits in France and Germany</h2>
+		<p class="intro">See how French and German authorities run franchised bus networks, from a large metropolis to small towns and rural districts. Each programme is organised with the local transport authority and can be tailored to your needs.</p>
+		<div class="visits-grid">
+			<div class="visit">
+				<img src="images/Lyon_web.jpg" alt="Bus network in Lyon, France" />
+				<div class="visit-body">
+					<span class="visit-tag">Large metropolis</span>
+					<h3>Lyon</h3>
+					<p class="visit-desc">How a major metropolitan authority split its network into two competitive franchise lots (bus and metro/light rail) under one unified brand.</p>
+					<p class="visit-meta">France · 1 or 2 days · Briefing at SYTRAL + field visit</p>
+					<div class="visit-actions">
+						<a href="mailto:contact@team-mobility.uk?subject=Study%20visit%20%E2%80%93%20Lyon" class="visit-btn">Register your interest</a>
+						<a href="TeamMobility_Study_Visit_Lyon.pdf" target="_blank">Programme (PDF)</a>
+					</div>
+				</div>
+			</div>
+			<div class="visit">
+				<img src="images/Selestat_web.jpg" alt="Bus services in Sélestat, France" />
+				<div class="visit-body">
+					<span class="visit-tag">Rural combined authority</span>
+					<h3>Sélestat</h3>
+					<p class="visit-desc">How four rural districts joined forces in a new combined authority to franchise one bus network, including demand-responsive services.</p>
+					<p class="visit-meta">France · 1 day · Briefing at City Hall + field visit</p>
+					<div class="visit-actions">
+						<a href="mailto:contact@team-mobility.uk?subject=Study%20visit%20%E2%80%93%20S%C3%A9lestat" class="visit-btn">Register your interest</a>
+						<a href="TeamMobility_Study_Visit_Selestat.pdf" target="_blank">Programme (PDF)</a>
+					</div>
+				</div>
+			</div>
+			<div class="visit">
+				<img src="images/Narbonne_web.jpg" alt="Bus network in Narbonne, France" />
+				<div class="visit-body">
+					<span class="visit-tag">Urban and coastal network</span>
+					<h3>Narbonne</h3>
+					<p class="visit-desc">How a town and its coastline merged urban and interurban buses into a single contract, with lessons from its 2025 renewal.</p>
+					<p class="visit-meta">France · 1 day · Briefing at City Hall + field visit</p>
+					<div class="visit-actions">
+						<a href="mailto:contact@team-mobility.uk?subject=Study%20visit%20%E2%80%93%20Narbonne" class="visit-btn">Register your interest</a>
+						<a href="TeamMobility_Study_Visit_Narbonne.pdf" target="_blank">Programme (PDF)</a>
+					</div>
+				</div>
+			</div>
+			<div class="visit">
+				<img src="images/Karlsruhe_web.jpg" alt="Karlsruhe Palace, Germany" />
+				<div class="visit-body">
+					<span class="visit-tag">15 years of franchising</span>
+					<h3>Karlsruhe</h3>
+					<p class="visit-desc">How a district that has franchised its buses for over 15 years reshaped its strategy to decarbonise the fleet, after merging two transport associations.</p>
+					<p class="visit-meta">Germany · 1 day · Briefing at City Hall + electric bus depot visit</p>
+					<div class="visit-actions">
+						<a href="mailto:contact@team-mobility.uk?subject=Study%20visit%20%E2%80%93%20Karlsruhe" class="visit-btn">Register your interest</a>
+						<a href="TeamMobility_Study_Visit_Karlsruhe.pdf" target="_blank">Programme (PDF)</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- OUTILS -->
+	<section id="tools" class="tools">
+		<div class="wrap section">
+			<h2 class="h2">Our tools for LTAs</h2>
+			<div class="tools-grid">
+				<div class="tool">
+					<h3>TM NetworkFit</h3>
+					<p>Helps LTAs audit and design their bus networks.</p>
+					<a href="TeamMobility_Tool_NetworkFit.pdf" download>Download the brochure (PDF)</a>
+				</div>
+				<div class="tool">
+					<h3>TM FleetFit</h3>
+					<p>Helps LTAs choose the right energy to green their bus fleets.</p>
+					<a href="TeamMobility_Tool_FleetFit.pdf" download>Download the brochure (PDF)</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- RÉFÉRENCES -->
+	<section id="references" class="wrap section references">
+		<h2 class="h2">References</h2>
+		<p class="intro">Selected work by our founding firms, Trans-Missions and KCW, for transport authorities across Europe.</p>
+
+		<div class="featured">
+			<article class="case">
+				<div class="case-head">
+					<img src="images/logo_sytral.png" alt="SYTRAL Mobilités" />
+					<div><h3>Lyon</h3><p class="case-meta">France · 2022–2025 · Population 1.9 million</p></div>
+				</div>
+				<dl>
+					<dt>The challenge</dt><dd>A large and expanding network, with several operator contracts to bring together under a single brand and common service standards.</dd>
+					<dt>Our role</dt><dd>Developing the strategy to split the network into two lots – metro and tram on one side, buses on the other – and delivering the franchising scheme, including a publicly owned company to manage customer relations.</dd>
+					<dt>The outcome</dt><dd>The first competitive tender in France to be split into two separate packages, designed to encourage competition.</dd>
+				</dl>
+				<a href="#visits" class="case-link">See it on a study visit →</a>
+			</article>
+			<article class="case">
+				<div class="case-head">
+					<img src="images/logo_selestat.png" alt="Communauté de Communes de Sélestat" />
+					<div><h3>Sélestat</h3><p class="case-meta">France · 2022–2025 · Population 78,000</p></div>
+				</div>
+				<dl>
+					<dt>The challenge</dt><dd>Four rural districts needed to procure a single bus network jointly.</dd>
+					<dt>Our role</dt><dd>Developing the network, including new demand-responsive transport (DRT) services, and delivering the franchising scheme for the newly created joint authority.</dd>
+					<dt>The outcome</dt><dd>The first franchise let by a French joint authority of this kind, comparable to a UK combined authority. The contract was awarded to the incumbent operator.</dd>
+				</dl>
+				<a href="#visits" class="case-link">See it on a study visit →</a>
+			</article>
+		</div>
+
+		<h3 class="group">Franchising in cities and regions</h3>
+		<div class="ref-grid">
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_idf.png" alt="Île-de-France Mobilités" /></div>
+				<p class="ref-meta">France · Since 2019</p>
+				<h4>Paris Region</h4>
+				<p class="ref-size">Population 12 million</p>
+				<p class="ref-mission">Competitive tendering of 15 bus contract lots.</p>
+			</div>
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_karlsruhe.png" alt="Landkreis Karlsruhe" /></div>
+				<p class="ref-meta">Germany · Since 2011</p>
+				<h4>Karlsruhe</h4>
+				<p class="ref-size">Population 300,000</p>
+				<p class="ref-mission">Ongoing support for a franchising authority in a medium-sized city.</p>
+				<a href="#visits" class="ref-visit">Study visit available →</a>
+			</div>
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_tec.png" alt="TEC" /></div>
+				<p class="ref-meta">Belgium · 2016–2023</p>
+				<h4>Wallonia</h4>
+				<p class="ref-size">Population 3.6 million</p>
+				<p class="ref-mission">The first competitive tender for contracted-out bus services in Wallonia.</p>
+			</div>
+		</div>
+
+		<h3 class="group">Small towns, rural areas and decarbonisation</h3>
+		<div class="ref-grid">
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_narbonne.png" alt="Le Grand Narbonne" /></div>
+				<p class="ref-meta">France · 2022–2024</p>
+				<h4>Narbonne</h4>
+				<p class="ref-size">Population 135,000</p>
+				<p class="ref-mission">Bus franchising combined with decarbonisation of the fleet.</p>
+					<a href="#visits" class="ref-visit">Study visit available →</a>
+			</div>
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_bautzen.png" alt="Landkreis Bautzen" /></div>
+				<p class="ref-meta">Germany · 2019–2021</p>
+				<h4>Bautzen District</h4>
+				<p class="ref-size">Population 290,000</p>
+				<p class="ref-mission">A mix of competitive tendering and direct awards to smaller operators.</p>
+			</div>
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_tec.png" alt="TEC" /></div>
+				<p class="ref-meta">Belgium · 2020–2024</p>
+				<h4>Wallonia</h4>
+				<p class="ref-size">27,000 pupils</p>
+				<p class="ref-mission">Franchising of home-to-school transport in rural areas.</p>
+			</div>
+		</div>
+
+		<h3 class="group">Municipal bus companies and strategic planning</h3>
+		<div class="ref-grid">
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_berlin.png" alt="Berlin Senate Department for Mobility" /></div>
+				<p class="ref-meta">Germany · 2008–2024</p>
+				<h4>Berlin</h4>
+				<p class="ref-size">Population 3.8 million</p>
+				<p class="ref-mission">Managing a direct award to a municipal bus company in a major city.</p>
+			</div>
+			<div class="ref">
+				<div class="ref-logo"><img src="images/logo_hsl.png" alt="HSL Helsinki Regional Transport" /></div>
+				<p class="ref-meta">Finland · 2024</p>
+				<h4>Helsinki</h4>
+				<p class="ref-size">Population 675,000</p>
+				<p class="ref-mission">Strategic planning for urban rail procurement.</p>
+			</div>
+		</div>
+
+		<h3 class="group">Other authorities our founding firms have worked with</h3>
+		<div class="logos">
+			<img src="images/Logos_clients_autres.png" alt="Logos of other transport authorities our founding firms have worked with, including French regions and départements, urban areas and cross-border bodies" />
+		</div>
+
+		<div class="ref-links">
+			<a href="https://wcpp.org.uk/wp-content/uploads/2025/10/Dr-Didier-van-de-Velde-Netherlands-Analysing-public-transport-governance.pdf" target="_blank">Our primary UK reference (PDF)</a>
+			<a href="Ref_PT.pdf" download onclick="telechargerPublications(event)">Publications about us (PDF)</a>
+		</div>
+	</section>
+
+	<!-- CONTACT -->
+	<section id="contact" class="contact">
+		<div class="wrap">
+			<div>
+				<h2 class="h2">Planning a new bus strategy or any projects?</h2>
+				<p>Tell us about your authority and we will put the right team together.</p>
+			</div>
+			<div class="contact-card">
+				<img src="images/ALE_web.jpg" alt="Arnaud Léger" />
+				<div>
+					<p class="cc-label">Your contact</p>
+					<p class="cc-name">Arnaud Léger</p>
+					<a href="mailto:contact@team-mobility.uk?subject=For%20the%20attention%20of%20Arnaud%20L%C3%A9ger" class="btn-navy">contact@team-mobility.uk</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- PIED DE PAGE -->
+	<footer class="footer">
+		<div class="wrap">
+			<span>&copy; 2026 Trans-Missions, trading as Team Mobility UK. All rights reserved.</span>
+			<span class="footer-links"><a href="https://www.linkedin.com/company/team-mobility-uk/" target="_blank" rel="noopener">LinkedIn</a><a href="Privacy_Notice.pdf" target="_blank">Privacy notice</a><a href="Legal Information.pdf" target="_blank">Legal information</a></span>
+		</div>
+	</footer>
+
+	<!-- Téléchargement des trois publications -->
+	<script>
+		function telechargerPublications(e) {
+			e.preventDefault();
+			var fichiers = ["Ref_PT.pdf", "Passenger-Transport_Team-Mobility-UK_German-Franchising-Model.pdf", "German franchising.pdf"];
+			fichiers.forEach(function (url, i) {
+				setTimeout(function () {
+					var lien = document.createElement("a");
+					lien.href = url;
+					lien.download = "";
+					document.body.appendChild(lien);
+					lien.click();
+					lien.remove();
+				}, i * 800);
+			});
+		}
+	</script>
+
+	<!-- Barre de raccourcis et rubrique News -->
+	<script>
+		(function () {
+			// Barre de raccourcis : visible dès que l'en-tête est dépassé
+			var bar = document.getElementById("quicknav");
+			var header = document.querySelector(".header");
+			function toggleBar() {
+				bar.classList.toggle("is-visible", window.scrollY > header.offsetHeight - 60);
+			}
+			window.addEventListener("scroll", toggleBar, { passive: true });
+			toggleBar();
+
+			// Lien de la section en cours mis en évidence
+			var links = bar.querySelectorAll(".quicknav-links a");
+			if ("IntersectionObserver" in window) {
+				var observer = new IntersectionObserver(function (entries) {
+					entries.forEach(function (entry) {
+						if (!entry.isIntersecting) return;
+						links.forEach(function (a) {
+							a.classList.toggle("is-active", a.getAttribute("href") === "#" + entry.target.id);
+						});
+					});
+				}, { rootMargin: "-45% 0px -50% 0px" });
+				links.forEach(function (a) {
+					var section = document.querySelector(a.getAttribute("href"));
+					if (section) observer.observe(section);
+				});
+			}
+
+			// News : du plus récent au plus ancien, badge « New », 4 visibles puis « Show all news »
+			var list = document.getElementById("news-list");
+			var more = document.getElementById("news-more");
+			var items = Array.prototype.slice.call(list.querySelectorAll(".news-item"));
+			items.sort(function (a, b) { return b.dataset.date.localeCompare(a.dataset.date); });
+			items.forEach(function (item) { list.appendChild(item); });
+			var now = new Date();
+			items.forEach(function (item, i) {
+				var age = (now - new Date(item.dataset.date)) / 86400000;
+				if (age >= 0 && age < 30) {
+					var badge = document.createElement("span");
+					badge.className = "news-new";
+					badge.textContent = "New";
+					item.querySelector(".news-meta").appendChild(badge);
+				}
+				if (i >= 4) item.classList.add("is-hidden");
+			});
+			if (items.length > 4) {
+				more.hidden = false;
+				more.textContent = "Show all news (" + items.length + ")";
+				more.addEventListener("click", function () {
+					var open = more.getAttribute("aria-expanded") === "true";
+					items.forEach(function (item, i) { if (i >= 4) item.classList.toggle("is-hidden", open); });
+					more.setAttribute("aria-expanded", String(!open));
+					more.textContent = open ? "Show all news (" + items.length + ")" : "Show fewer";
+				});
+			}
+		})();
+	</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4d18bc7926b34fa289647e480066c2b0"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
