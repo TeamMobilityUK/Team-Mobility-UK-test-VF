@@ -126,10 +126,27 @@
 
 		/* Offre */
 		.offer { padding-top: 56px; padding-bottom: 88px; }
-		.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
-		.card { border: 1px solid var(--line); border-radius: 14px; padding: 28px; }
-		.card h3 { margin: 0 0 10px; font-size: 20px; }
-		.card p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+		.services { display: flex; gap: 20px; align-items: stretch; }
+		.svc-panel { border-radius: 16px; padding: 20px; display: flex; flex-direction: column; }
+		.svc-advisory { background: #F2F6E6; flex: 4 1 0; min-width: 0; }
+		.svc-assurance { background: #E9EEF8; flex: 1 1 0; min-width: 240px; }
+		.svc-label { margin: 0 0 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--link); }
+		.svc-assurance .svc-label { color: var(--blue); }
+		.svc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; flex: 1; }
+		.svc { background: #FFFFFF; border-radius: 12px; border-top: 4px solid var(--accent); padding: 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+		.svc-assurance .svc { border-top-color: var(--blue); }
+		.svc-alt { border-top: 4px dashed var(--link); position: relative; }
+		.svc-alt::before { content: ""; position: absolute; left: -9px; top: 8px; bottom: 8px; border-left: 2px dashed var(--line); }
+		.svc h3 { margin: 0; font-size: 22px; color: var(--blue); display: flex; align-items: center; gap: 10px; }
+		.svc-num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: var(--link); color: #FFFFFF; font-size: 14px; flex: none; }
+		.svc-sub { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--link); }
+		.svc p:not(.svc-sub) { margin: 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+		.svc strong { color: var(--ink); }
+		@media (max-width: 1180px) {
+			.services { flex-direction: column; }
+			.svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+			.svc-alt::before { display: none; }
+		}
 
 		/* Équipe */
 		.team { background: var(--light); }
@@ -267,6 +284,8 @@
 			.about-box, .tool { padding: 24px; }
 			.tools-grid { grid-template-columns: 1fr; }
 			.visits-grid { grid-template-columns: 1fr; }
+			.svc-grid { grid-template-columns: 1fr; }
+			.svc-panel { padding: 14px; }
 			.contact .wrap { padding-top: 56px; padding-bottom: 56px; }
 			.contact .wrap > div { flex-basis: 100%; }
 			.btn-navy { font-size: 16px; padding: 14px 22px; }
@@ -287,7 +306,7 @@
 		<div class="wrap quicknav-inner">
 			<a href="#" class="quicknav-brand">team mobility <span>UK</span></a>
 			<nav class="quicknav-links" aria-label="Sections">
-				<a href="#offer">What we do</a>
+				<a href="#offer">Our services</a>
 				<a href="#team">Our team</a>
 				<a href="#visits">Study visits</a>
 				<a href="#tools">Tools</a>
@@ -309,7 +328,7 @@
 				<span class="uk" aria-hidden="true">UK</span>
 			</a>
 			<nav class="menu" aria-label="Main">
-				<a href="#offer">What we do</a>
+				<a href="#offer">Our services</a>
 				<a href="#team">Our team</a>
 				<a href="#visits">Study visits</a>
 				<a href="#tools">Tools</a>
@@ -426,17 +445,44 @@
 		</div>
 	</section>
 
-	<!-- NOTRE OFFRE -->
+	<!-- NOS SERVICES -->
 	<section id="offer" class="wrap offer">
-		<h2 class="h2">What we do for LTAs</h2>
-		<p class="intro">A custom-built team for each authority, flexible and responsive, covering the full journey to a new delivery model.</p>
-		<div class="cards">
-			<div class="card"><h3>Operating model &amp; governance</h3><p>Choosing between franchising, partnerships and municipal ownership; governance set-up and change management.</p></div>
-			<div class="card"><h3>Network planning &amp; ticketing</h3><p>Network design, intermodality, MaaS and fares integration, urban and rural.</p></div>
-			<div class="card"><h3>Contract design &amp; letting</h3><p>Contract packaging, cost modelling, procurement and transition to franchised services.</p></div>
-			<div class="card"><h3>Fleet decarbonisation</h3><p>Energy choices, depots and hubs, and zero-emission fleet strategy.</p></div>
-			<div class="card"><h3>Benchmarking &amp; study visits</h3><p>See franchised networks in France and Germany first-hand and compare with your own.</p></div>
-			<div class="card"><h3>Proprietary tools</h3><p>Ready-to-use audit tools for network design and fleet energy choices.</p></div>
+		<h2 class="h2">Our services</h2>
+		<p class="intro">Five ways we help, supporting each step of your bus reform journey.</p>
+		<div class="services">
+			<div class="svc-panel svc-advisory">
+				<p class="svc-label">Advisory</p>
+				<div class="svc-grid">
+					<article class="svc">
+						<h3><span class="svc-num">1</span>Explore</h3>
+						<p class="svc-sub">Study visits</p>
+						<p>See franchising and zero-emission buses in practice in Sélestat, Narbonne, Lyon (France) and Karlsruhe (Germany), with the authorities that run them.</p>
+					</article>
+					<article class="svc">
+						<h3><span class="svc-num">2</span>Diagnose</h3>
+						<p class="svc-sub">Network and fleet models</p>
+						<p><strong>TM NetworkFit</strong> maps service levels against potential demand.<br /><strong>TM FleetFit</strong> compares bus energies and their costs.</p>
+					</article>
+					<article class="svc">
+						<h3><span class="svc-num">3</span>Deliver</h3>
+						<p class="svc-sub">Franchising implementation</p>
+						<p>Contract design, procurement and the transition to the new operating model, through to the first day of service.</p>
+					</article>
+					<article class="svc svc-alt">
+						<h3>Partner</h3>
+						<p class="svc-sub">Enhanced Partnerships</p>
+						<p>An alternative to franchising: set up and strengthen an Enhanced Partnership with local operators, with clear commitments on both sides.</p>
+					</article>
+				</div>
+			</div>
+			<div class="svc-panel svc-assurance">
+				<p class="svc-label">Independent assurance</p>
+				<article class="svc">
+					<h3>Assure</h3>
+					<p class="svc-sub">Approved person report</p>
+					<p>An independent report on your franchising assessment, as required under section 123D of the Transport Act 2000.</p>
+				</article>
+			</div>
 		</div>
 	</section>
 
